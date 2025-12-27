@@ -1,0 +1,12 @@
+.originals-img {
+  height: 240px;
+  width: 320px;
+  margin: 30px;
+  border-radius: 6px;
+}
+.originals-con {
+  background-color: black;
+  flex-wrap: wrap;
+  padding: 60px;
+  color: white;
+}

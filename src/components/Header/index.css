@@ -1,0 +1,174 @@
+.link {
+  text-decoration: none;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  padding-right: 10px;
+}
+
+.searchBar {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.search {
+  width: 264px;
+  height: 40px;
+  background-color: black;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 6px;
+  outline: none;
+  border-width: 1px;
+  border-radius: 3px;
+  border-style: solid;
+  margin-right: 10px;
+}
+
+@media screen and (max-width: 767px) {
+  .nav-1 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 30px;
+  }
+  .searchBar {
+    height: 24px;
+    width: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .link {
+    font-size: 12px;
+    margin: 6px;
+  }
+  .closeicon {
+    color: white;
+    font-size: 30px;
+    background: none;
+    border: none;
+  }
+  .Header {
+    display: flex;
+    justify-content: space-between;
+    padding-left: auto;
+    padding-right: auto;
+    align-items: center;
+    height: 75px;
+    width: 100vw;
+    background-color: rgba(0, 0, 0, 0.3);
+  }
+  .menubar {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: white;
+    background-color: black;
+    padding: 10px;
+  }
+  .nav-items {
+    display: none;
+    list-style-type: none;
+  }
+  .link {
+    text-decoration: none;
+    color: white;
+    font-size: 8px;
+    font-weight: bold;
+    padding-right: 10px;
+  }
+
+  .home-logo {
+    width: 100px;
+    height: 27px;
+    margin-left: 0px;
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .icon {
+    font-size: 24px;
+    background: none;
+    border: none;
+    color: white;
+    width: 30px;
+    height: 30px;
+  }
+  .avatar {
+    display: none;
+  }
+  .menu {
+    border: none;
+    background: none;
+    color: white;
+    font-size: 40px;
+    margin-right: 20px;
+  }
+  .nav-2 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-right: 20px;
+  }
+}
+@media screen and (min-width: 992px) {
+  .link {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    padding-right: 10px;
+  }
+  .menu {
+    display: none;
+  }
+  .Header {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 40px;
+    align-items: center;
+    height: 75px;
+    background-color: rgba(0, 0, 0, 0.3);
+    width: 100vw;
+  }
+  .home-logo {
+    width: 130px;
+    height: 35px;
+
+    margin-right: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: skewX();
+  }
+  .icon {
+    font-size: 30px;
+    background: none;
+    border: none;
+    color: white;
+    margin-right: 30px;
+    cursor: pointer;
+  }
+
+  .nav-items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style-type: none;
+  }
+  .nav-1 {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 60px;
+  }
+  .nav-2 {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-right: 60px;
+  }
+}

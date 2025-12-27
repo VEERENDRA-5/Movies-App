@@ -1,0 +1,39 @@
+.account-bg {
+  height: 60vh;
+  background-color: white;
+  padding: 120px;
+}
+.account-head {
+  font-size: 30px;
+  font-family: 'roboto';
+}
+hr {
+  height: 1px;
+  color: #1e293b;
+}
+.sub {
+  display: flex;
+  align-self: flex-start;
+  margin: 10px;
+}
+.side-headings {
+  margin-right: 20px;
+  font-weight: bold;
+  color: #1e293b;
+}
+.logout-button {
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-family: 'roboto';
+  border-radius: 6px;
+  width: 120px;
+  height: 40px;
+  margin-top: auto;
+  margin-bottom: auto;
+  margin-left: auto;
+  margin-right: auto;
+  border-width: 0px;
+  align-self: center;
+  cursor: pointer;
+}

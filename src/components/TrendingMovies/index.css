@@ -1,0 +1,13 @@
+.trending-img {
+  height: 240px;
+  width: 320px;
+  margin: 10px;
+  border-radius: 6px;
+}
+.trending-con {
+  background-color: black;
+  flex-wrap: wrap;
+  padding: 60px;
+  color: white;
+  padding-bottom: 10px;
+}

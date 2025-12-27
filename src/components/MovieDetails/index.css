@@ -1,0 +1,133 @@
+.movie-details {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  font-family: 'roboto';
+
+  padding-top: 20px;
+  padding-bottom: 10px;
+}
+.movie-content {
+  color: white;
+  font-family: 'roboto';
+  margin-top: 6%;
+  margin-left: 8%;
+}
+.content-head {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+.content-overview {
+  font-size: 16px;
+  width: 25vw;
+  margin-bottom: 15px;
+}
+.content-details {
+  color: white;
+  display: flex;
+  font-size: 22px;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+}
+.content-head {
+  font-size: 26px;
+}
+.content-det {
+  margin-right: 20px;
+}
+.content-button {
+  width: 90px;
+  height: 36px;
+  background-color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: 'roboto';
+}
+.list-items {
+  list-style-type: none;
+  margin-left: 12px;
+}
+.similarMovies {
+  background-color: black;
+  padding: 6%;
+  display: flex;
+  justify-content: stretch;
+  width: 100vw;
+  flex-wrap: wrap;
+  color: white;
+  font-family: 'roboto';
+}
+.similarMovies-head {
+  color: white;
+  font-family: 'roboto';
+  background-color: black;
+  padding-left: 5%;
+}
+.similarMovies-img {
+  height: 200px;
+  width: 260px;
+  margin: 12px;
+  border-radius: 6px;
+}
+.details-head {
+  font-size: 25px;
+  margin: 12px;
+}
+@media screen and (max-width: 767px) {
+  .similarMovies-img {
+    height: 90px;
+    width: 110px;
+    margin: 6px;
+    border-radius: 6px;
+  }
+  .details-head {
+    font-size: 20px;
+    margin: 12px;
+  }
+  .movie-content {
+    color: white;
+    font-family: 'roboto';
+    margin-top: 6%;
+    margin-left: 8%;
+  }
+  .content-head {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+  }
+  .content-overview {
+    font-size: 16px;
+    width: 85vw;
+    margin-bottom: 15px;
+  }
+  .content-details {
+    color: white;
+    display: flex;
+    font-size: 22px;
+    justify-content: flex-start;
+    margin-bottom: 10px;
+  }
+  .content-head {
+    font-size: 26px;
+  }
+  .content-det {
+    margin-right: 20px;
+  }
+  .movie-details {
+    display: flex;
+    justify-content: stretch;
+    align-items: flex-start;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-family: 'roboto';
+    flex-wrap: wrap;
+    padding-top: 20px;
+    padding-bottom: 10px;
+  }
+}

@@ -1,0 +1,75 @@
+.home-banner {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh;
+  margin-left: 8%;
+}
+@media screen and (max-width: 768px) {
+  .home-banner-head {
+    font-family: 'roboto';
+    font-weight: 500;
+    font-size: 36px;
+    letter-spacing: 0px;
+    
+    margin-bottom: 10px;
+  }
+  .home-banner-para {
+
+    font-family: 'roboto';
+    font-weight: 300;
+    font-size: 16px;
+    letter-spacing: 0%;
+    width: 296px;
+    top: 255px;
+    left: 32px;        margin-bottom: 10px;
+
+
+  }
+  .home-banner-button {
+    color: black;
+    border-width: 0px;
+     margin-bottom: 10px;
+height: 28px;
+    width: 98px;
+    border-radius: 3px;
+    left: 32px;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .home-banner-para {
+
+    font-family: 'roboto';
+    font-weight: 300;
+    font-size: 20px;
+    letter-spacing: 0%;
+    width: 443px; 
+       margin-bottom:15px;
+
+    top: 309px;
+    left: 164px;
+  }
+  .home-banner-head {
+    font-family: 'roboto';
+    font-weight: 500;
+    font-size: 64px;
+    letter-spacing: 0px;
+height: 65px;
+    top: 223px;
+    left: 164px;
+    margin-bottom: 20px;
+  }
+  .home-banner-button {
+    color: black;
+    border-width: 0px;    margin-bottom: 0px;
+
+    height: 36px;
+    width: 98px;
+    border-radius: 3px;
+    left: 164px;
+    margin-top: 10px;
+  }
+}

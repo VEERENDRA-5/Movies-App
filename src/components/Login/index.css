@@ -1,0 +1,114 @@
+.form-ele {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7));
+  width: 356px;
+  height: 380px;
+  top: 292px;
+  left: 492px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  padding-top: 20px;
+}
+.login-head {
+  font-size: 30px;
+  font-weight: bold;
+  font-family: 'roboto';
+  color: white;
+  margin-top: 7%;
+  margin-bottom: 3%;
+}
+.input {
+  width: 280px;
+  height: 40px;
+  margin-top: 10px;
+  background-color: #333333;
+  border: none;
+  color: white;
+  padding: 5px;
+  font-size: 15px;
+  font-family: 'roboto';
+  outline: none;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.name-input-con {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.login-button {
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  font-family: 'roboto';
+  border-radius: 6px;
+  width: 280px;
+  height: 40px;
+  margin-top: auto;
+  cursor: pointer;
+
+  margin-bottom: auto;
+  border-width: 0px;
+}
+.error {
+  color: red;
+  font-size: 12px;
+  font-family: 'roboto';
+}
+
+@media screen and (min-width: 726px) {
+  .login-bg {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+      url('https://res.cloudinary.com/dnbiwzizv/image/upload/v1765798743/8ccaf66f19edc15e3aa6b6a1301fd6667bf2509e_cmdkvx.jpg');
+    min-height: 100vh;
+    height: 100%;
+    width: 100vw;
+    position: relative;
+    margin: 0px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .login-logo {
+    position: absolute;
+    width: 180px;
+    height: 52px;
+    top: 48px;
+    left: 165px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: skewX();
+  }
+}
+
+@media screen and (max-width: 726px) {
+  .login-bg {
+    background-color: black;
+    min-height: 100vh;
+    height: 100%;
+    width: 100vw;
+    position: relative;
+    margin: 0px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .login-logo {
+    position: absolute;
+    width: 180px;
+    height: 52px;
+    top: 32px;
+    left: 32px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: skewX();
+  }
+}
